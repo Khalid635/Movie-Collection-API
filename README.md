@@ -40,7 +40,7 @@ uvicorn main:app --reload
 ```bash
 curl -X POST http://127.0.0.1:8000/movies \
   -H "Content-Type: application/json" \
-  -d '{"movie_id": 1, "title": "Inception", "director": "Christopher Nolan", "genre": "action", "duration": 148, "rating": 4.8}'
+  -d '{"title": "Inception", "director": "Christopher Nolan", "genre": "action", "duration": 148, "rating": 4.8}'
 ```
 
 ## Author
